@@ -9,10 +9,13 @@
 		"grunt-contrib-imagemin": "^1.0.1",
 		"grunt-contrib-requirejs": "^1.0.0",
 		"grunt-contrib-uglify": "^2.0.0",
-		"grunt-svgmin": "^3.3.0"
+		"grunt-svgmin": "^3.3.0",
+		"jest": "^30.5.2",
+		"jest-environment-jsdom": "^30.5.2"
 	},
 	"scripts": {
-		"build": "grunt"
+		"build": "grunt",
+		"test": "jest"
 	},
 	"description": "glitch images with jpg encoding",
 	"repository": {
