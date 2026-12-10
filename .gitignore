@@ -1,4 +1,5 @@
 .idea/
+**/.terraform/
 
 #Mac OS files
 .DS_Store
