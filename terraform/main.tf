@@ -31,7 +31,7 @@ resource "aws_instance" "app_server" {
   depends_on = [module.vpc]
 
   tags = {
-    Name = "ec2-jpg-glitch"
+    Name = "jpg-glitch-ec2"
   }
 }
 
@@ -39,7 +39,7 @@ module "vpc" {
   source  = "terraform-aws-modules/vpc/aws"
   version = "5.19.0"
 
-  name = "vpc-jpg-glitch"
+  name = "jpg-glitch-vpc"
   cidr = "10.0.0.0/16"
 
   azs             = ["us-west-2a"]
@@ -47,7 +47,7 @@ module "vpc" {
 }
 
 resource "aws_security_group" "app" {
-  name   = "sg-jpg-glitch"
+  name   = "jpg-glitch-sg"
   vpc_id = module.vpc.vpc_id
 
   ingress {
